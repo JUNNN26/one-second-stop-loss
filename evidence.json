@@ -1,0 +1,67 @@
+[
+  {
+    "loop": 1,
+    "kind": "stop-loss",
+    "target_price": 88000,
+    "origin_tx": "0x5f63835e1a90b580f40c9f652c49c919755c35c0b860000f406aeecc8f3ae028",
+    "origin_ts": 1796455583,
+    "reactive_tx": "0x0bc69c8a0d5935de7bf6b52b7c4d330216c85090b6c59becaec80859d79e0230",
+    "reactive_ts": 1796455582,
+    "callback_tx": "0xf2c89be7990f10b6f1c29d203bbe4eedc860aa7bb9a7e76011afc57c28381ea8",
+    "callback_ts": 1796455584,
+    "latency_reactive_leg_s": -1,
+    "latency_callback_leg_s": 2,
+    "latency_full_loop_s": 1
+  },
+  {
+    "loop": 2,
+    "kind": "take-profit",
+    "target_price": 112000,
+    "origin_tx": "0x02d1ab8d611f9bc2326ce71810773d28f54feb7b8b332a7135ec55d51c277fd3",
+    "origin_ts": 1796455685,
+    "reactive_tx": "0x8a3e08377ac010f1f91b4e047aa61304c37b59b90cb8482889ee26c55f617ea6",
+    "reactive_ts": 1796455684,
+    "callback_tx": "0xa62d364de3dc748e26d906cb8093afe2fe03a1b2759ecec25073f253978ccab9",
+    "callback_ts": 1796455686,
+    "latency_reactive_leg_s": -1,
+    "latency_callback_leg_s": 2,
+    "latency_full_loop_s": 1
+  },
+  {
+    "loop": 3,
+    "kind": "stop-loss",
+    "target_price": 87000,
+    "origin_tx": "0xf12b0cb6dd583e86ef111910f6dcff82d06e78e6655ca7935ff23946ba397bba",
+    "origin_ts": 1796455777,
+    "reactive_tx": "0x4ccc938859d2e3f0a9b9cfe436f8c54a1b2355cd357151f4ca5aa71114c6c0d1",
+    "reactive_ts": 1796455776,
+    "callback_tx": "0x7cd001e827389fd185d25255ff0bd4d83d91b576a07edffee21d528c1b076597",
+    "callback_ts": 1796455778,
+    "latency_reactive_leg_s": -1,
+    "latency_callback_leg_s": 2,
+    "latency_full_loop_s": 1
+  },
+  {
+    "veto_demo": {
+      "veto_origin_tx": "0xc20a9b1b906a99dd313a3f17e04c57e3b7059c3195be9aa6753723ce1d87f96a",
+      "vetoed_reactive_tx": "0xb6c1e9d2a26575d591795ad22f4df567af8856df651ef07257979bdbc11bd799",
+      "vault_executions_before": 3,
+      "vault_executions_after": 3,
+      "execution_suppressed": true
+    }
+  },
+  {
+    "loop": 4,
+    "kind": "stop-loss-after-veto-lifted",
+    "target_price": 85500,
+    "origin_tx": "0xb2cf11fe103a5fc4fca61f941c030d5d37ed47d371455a119c2adf37fb09c6c6",
+    "origin_ts": 1796455927,
+    "reactive_tx": "0xa2d52c2d4c176727dc6d70803e39132d838df1edc532417356f566b9f7fb2cb4",
+    "reactive_ts": 1796455926,
+    "callback_tx": "0xc1366b5eeb17ba216aa8e71b89f5d7f4b28dbf484775da0374ac810fbe6a99f9",
+    "callback_ts": 1796455927,
+    "latency_reactive_leg_s": -1,
+    "latency_callback_leg_s": 1,
+    "latency_full_loop_s": 0
+  }
+]

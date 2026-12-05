@@ -1,0 +1,15 @@
+{
+  "baseSepolia": {
+    "chainId": 84532,
+    "mockPositionToken": "0xa830b28B78f05fe6f289FEc9821aBB3D9593f988",
+    "mockUSD": "0x94E99Db729257114D026e2f5002BeE44f1b63B97",
+    "mockPair": "0x574D028707f46a7b3309283A6E205Cf0385DDcc5",
+    "mockDEX": "0x9351A09e19e4A62118Bb1CE0185036469Aac3A17",
+    "stopLossVault": "0x054D60332e2bF157D2eFf710AC2479a43A7dC232",
+    "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585"
+  },
+  "lasna": {
+    "chainId": 5318007,
+    "aiStopLossReactive": "0x06cC69204fFAf25c73583A373de255be2A1B2B19"
+  }
+}
